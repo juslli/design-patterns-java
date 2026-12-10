@@ -10,6 +10,7 @@ Projeto do desafio final de Padrões de Projeto (DIO), com foco no padrão **Str
 
 - `Frete`: interface (o "contrato") com o método `calcular`
 - `FretePadrao`: cobra R$ 20,00 fixos
+- `FreteExpresso`: cobra R$ 35,00 fixos
 - `FreteGratis`: não cobra nada
 - `Pedido`: usa qualquer `Frete` sem saber como ele calcula
 - `Main`: roda o exemplo
@@ -23,6 +24,7 @@ Projeto do desafio final de Padrões de Projeto (DIO), com foco no padrão **Str
 
     Com frete padrao: 120.0
     Com frete gratis: 100.0
+    Com frete expresso: 135.0
 
 ## Por que usar?
 
