@@ -1,5 +1,7 @@
 # Design Patterns em Java: Strategy
 
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white) ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+
 Projeto do desafio final de Padrões de Projeto (DIO), com foco no padrão **Strategy**.
 
 ## O que é o Strategy?
@@ -29,3 +31,9 @@ Projeto do desafio final de Padrões de Projeto (DIO), com foco no padrão **Str
 ## Por que usar?
 
 Para criar uma nova regra de frete, basta criar uma nova classe que implementa `Frete`. Nenhuma classe existente precisa ser alterada.
+
+---
+
+## 📄 Licença
+
+Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](./LICENSE) para mais detalhes.

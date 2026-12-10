@@ -1,1 +1,11 @@
 *.class
+*.jar
+*.war
+target/
+build/
+.gradle/
+out/
+.idea/
+*.iml
+.vscode/
+.DS_Store
